@@ -1,0 +1,46 @@
+# Neural Style Transfer
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
+![Category](https://img.shields.io/badge/Category-Computer-Vision-green)
+![Difficulty](https://img.shields.io/badge/Difficulty-Intermediate-orange)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
+## Overview
+Gram matrix optimization for style blending and fast feed-forward style transfer.
+
+## Tech Stack
+torch,torchvision,pillow,matplotlib
+
+## Project Structure
+```
+neural-style-transfer/
+├── data/               # Raw & processed datasets
+├── notebooks/          # Jupyter exploration notebooks
+│   └── exploration.ipynb
+├── src/                # Source code
+│   ├── __init__.py
+│   ├── data_loader.py
+│   ├── model.py
+│   └── evaluate.py
+├── tests/              # Unit tests
+├── requirements.txt
+├── main.py
+└── README.md
+```
+
+## Quick Start
+```bash
+git clone https://github.com/singiredds-boop/neural-style-transfer.git
+cd neural-style-transfer
+pip install -r requirements.txt
+python main.py
+```
+
+## Results
+> Run `python main.py` to see model metrics and outputs.
+
+## Contributing
+Pull requests are welcome! Please open an issue first to discuss what you'd like to change.
+
+## License
+MIT
